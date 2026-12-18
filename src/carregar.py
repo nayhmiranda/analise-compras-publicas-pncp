@@ -1,15 +1,4 @@
-"""
-carregar.py  -  CARGA NO POSTGRESQL   (voce completa os trechos com ____)
-=========================================================================
-Passos:  1) recria o banco e as tabelas (banco.recriar_banco + sql/01_criar_banco.sql)
-         2) carrega as 4 DIMENSOES   3) carrega a FATO (as dimensoes vem primeiro!)   4) confere as contagens
-Usa so o que o kit ja traz: src/config.py e src/banco.py (recriar_banco, conectar, executar_script, inserir_em_lote, consultar).
-O sql/01_criar_banco.sql e o SEU script (veja a secao 4.3 do enunciado): crie esse arquivo antes de rodar a carga.
-Ele so cria as tabelas: o banco em si e recriado por banco.recriar_banco().
-Dica: veja a carga em lote do 1_extrair.py do Desafio Transparencia (banco.inserir_em_lote).
 
-COMO RODAR (depois do montar_tabelas):   python -m src.carregar
-"""
 
 import pandas as pd
 
