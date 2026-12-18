@@ -1,12 +1,3 @@
-"""
-banco.py  -  conexao e utilitarios do PostgreSQL
-------------------------------------------------
-Mesmo papel do banco.py dos projetos anteriores: abrir conexao, executar SQL e
-inserir em lote. Acrescenta recriar_banco() (o CREATE DATABASE do PostgreSQL
-precisa de autocommit e de uma conexao em OUTRO banco) e executar_script() para
-rodar os arquivos da pasta sql/.
-"""
-
 import re
 
 import psycopg2
