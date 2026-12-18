@@ -3,7 +3,6 @@
 Projeto avaliativo do Módulo 2 (Análise de Dados com Python e PostgreSQL).
 Esteira completa: **dados brutos do PNCP → Python (auditoria e limpeza) → PostgreSQL (Star Schema) → Power BI (dashboard executivo)**.
 
-**Projeto de Recuperação (Módulo 2).** Nesta entrega a defesa técnica é **escrita neste README** (seções 5 a 10), sem vídeo.
 
 ## 1. Contexto do problema
 
