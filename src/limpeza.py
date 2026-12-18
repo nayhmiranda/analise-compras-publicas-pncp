@@ -1,16 +1,3 @@
-"""
-limpeza.py  -  FUNCOES DE LIMPEZA   (voce completa os trechos marcados com ____)
-============================================================================
-Cada funcao resolve UM problema dos dados brutos (CNPJ com mascara, "R$ 1.234,56", datas em varios formatos...).
-Leia o texto da funcao, olhe os exemplos e troque cada  ____  pelo codigo certo.
-O que vem depois de "COMPLETE:" explica, em uma frase, o que fazer.
-
-COMO SABER SE ACERTOU:   python -m src.limpeza
-O arquivo testa as suas funcoes com os exemplos do casos_de_teste.docx e mostra  ✔ (acertou)  ou  ✘ (confira de novo).
-Faca uma funcao por vez, na ordem em que aparecem: as ultimas usam as primeiras.
-Dica de ouro: se travar, volte ao guia_de_referencias.docx: ele diz em qual trabalho antigo voce ja viu algo parecido.
-"""
-
 from datetime import datetime
 
 # Textos que significam "sem valor" num campo de TEXTO (sempre comparados em MAIUSCULAS)
