@@ -1,9 +1,3 @@
-"""
-config.py  (pronto)
--------------------
-Caminhos do projeto e credenciais do banco (lidas do .env, que NAO vai para o Git).
-"""
-
 import os
 from pathlib import Path
 
