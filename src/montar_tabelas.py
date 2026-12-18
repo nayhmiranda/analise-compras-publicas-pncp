@@ -1,14 +1,3 @@
-"""
-montar_tabelas.py  -  DOS CSVs BRUTOS ATE A FATO E AS 4 DIMENSOES   (voce completa os trechos com ____)
-========================================================================================================
-Aqui voce usa as funcoes do src/limpeza.py e aplica as regras de negocio do enunciado (secao 4.2), UMA ETAPA POR VEZ.
-Cada etapa tem o numero da regra. O que vem depois de "COMPLETE:" explica o que fazer.
-
-COMO RODAR:   python -m src.montar_tabelas
-Ele grava os arquivos em data/processed/ e imprime numeros de conferencia: compare com o anexo 8 do enunciado
-(totais de conferencia). Se um numero nao bate, o erro esta na etapa logo acima dele.
-"""
-
 import pandas as pd
 
 from src import config, limpeza
